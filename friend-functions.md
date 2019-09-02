@@ -1,0 +1,1 @@
+They are not a member of the class even if they are defined inside the class. They can as well be defined outside of the class. To use them we use the keyword friend.
