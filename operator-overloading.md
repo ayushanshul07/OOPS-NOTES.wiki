@@ -15,7 +15,7 @@ Both overloaded new and delete operator functions are static members by default.
 
    void * operator new(size_t size)  
    {  
-        cout<< "Overloading new operator with size: " << size << endl; 
+        cout<< "Overloading new operator with size: " << size << endl;  
         void * p = ::new student();  
         //void * p = malloc(size); will also work fine 
       
